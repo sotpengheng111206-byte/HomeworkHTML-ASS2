@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="/Web front/style.css">
+    <link rel="stylesheet" href="/Web front/script.js">
+</head>
+<body>
+
+     <h1 align="center" class="system">Student Management System</h1>
+    <br>
+    <br>
+<div class="container">
+
+    <div class="box">
+        <h1>Add Student</h1>
+
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="number" id="studentAge" placeholder="Student Age">
+
+        <select id="studentGender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <div class="box">
+        <h1>Update Student</h1>
+
+        <input type="number" id="editID" placeholder="Student ID">
+        <input type="text" id="editName" placeholder="Student Name">
+        <input type="number" id="editAge" placeholder="Student Age">
+
+        <select id="editGender">
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+
+        <button onclick="updateStudent()">Update Student</button>
+    </div>
+
+</div>
+
+<!-- ONE RESULT TABLE -->
+<div class="table-box">
+    <h1>Student List</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
